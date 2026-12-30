@@ -1,60 +1,45 @@
 {
   "name": "dsh-sidebar-view-density",
-  "version": "1.0.0",
-  "description": "DSH 侧栏视图切换：详细列表 / 单列 / 双列 / 自定义列数与间距，带紧凑视图、会话行按钮显示方式（悬浮或延迟），提供独立设置页。",
+  "version": "2.0.0",
+  "description": "Shows the left sidebar's workspace groups in two columns when grouped by workspace. Trimmed fork of yz-china/dsh-sidebar-view-density.",
   "license": "MIT",
-  "author": "yz-china",
   "type": "module",
-  "main": "./lib/index.js",
+  "main": "./index.js",
   "exports": {
-    ".": "./lib/index.js",
-    "./client": "./lib/client.js",
-    "./package.json": "./package.json"
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
   },
   "files": [
-    "lib/index.js",
-    "lib/client.js",
+    "index.js",
+    "client.js",
     "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
     "README.md",
     "LICENSE"
   ],
+  "icon": "./icon.svg",
+  "engines": {
+    "dsh": "^0.4.0-rc.2"
+  },
   "keywords": [
     "dsh-plugin",
     "deepseek-harness",
     "sidebar",
-    "layout",
-    "grid",
-    "view-density",
-    "ui"
+    "workspace",
+    "columns"
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/yz-china/dsh-sidebar-view-density.git"
+    "url": "git+https://github.com/Iridium-777/dsh-sidebar-view-density.git"
   },
-  "homepage": "https://github.com/yz-china/dsh-sidebar-view-density#readme",
+  "homepage": "https://github.com/Iridium-777/dsh-sidebar-view-density#readme",
   "bugs": {
-    "url": "https://github.com/yz-china/dsh-sidebar-view-density/issues"
-  },
-  "engines": {
-    "node": ">=22.19.0"
-  },
-  "publishConfig": {
-    "registry": "https://registry.npmjs.org/",
-    "access": "public"
-  },
-  "peerDependencies": {
-    "@deepseek-ai/dsh-client-ui-sidebar": "^0.2.2-rc.5 || >=0.2.2",
-    "@deepseek-ai/dsh-client-ui-primitives": "^0.2.2-rc.5 || >=0.2.2",
-    "react": "^18.2.0 || ^19.0.0",
-    "react-dom": "^18.2.0 || ^19.0.0"
-  },
-  "peerDependenciesMeta": {
-    "react": {
-      "optional": true
-    },
-    "react-dom": {
-      "optional": true
-    }
+    "url": "https://github.com/Iridium-777/dsh-sidebar-view-density/issues"
   },
   "dsh": {
     "bundle": {
@@ -63,10 +48,7 @@
     "client": {
       "platform": "web",
       "immediately": true,
-      "inject": [
-        "@deepseek-ai/dsh-client-ui-sidebar",
-        "@deepseek-ai/dsh-client-ui-primitives"
-      ]
+      "inject": []
     }
   }
 }

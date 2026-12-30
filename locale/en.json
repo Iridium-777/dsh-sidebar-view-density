@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Workspace groups in two columns",
+    "description": "Shows the left sidebar's workspace groups in two columns when grouped by workspace. Sessions inside each group stay single-column, and the flat list and search results are unchanged.",
+    "detail": "docs/DETAIL.md"
+  }
+}
